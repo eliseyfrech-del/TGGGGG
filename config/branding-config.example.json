@@ -1,0 +1,39 @@
+{
+  "app": {
+    "name": "YourAppName",
+    "packageName": "com.yourcompany.yourapp",
+    "versionCode": 10000,
+    "versionName": "1.0.0"
+  },
+  "branding": {
+    "colors": {
+      "primary": "#2196F3",
+      "primaryDark": "#1976D2",
+      "accent": "#FF4081",
+      "background": "#FFFFFF"
+    },
+    "theme": {
+      "defaultTheme": "blue",
+      "supportDarkMode": true
+    }
+  },
+  "api": {
+    "useCustomServer": false,
+    "serverHost": "149.154.167.50",
+    "serverPort": 443
+  },
+  "features": {
+    "enableVoiceCalls": true,
+    "enableVideoCalls": true,
+    "enableSecretChats": true,
+    "enableChannels": true,
+    "enableBots": true
+  },
+  "links": {
+    "website": "https://yourapp.com",
+    "supportEmail": "support@yourapp.com",
+    "privacyPolicy": "https://yourapp.com/privacy",
+    "termsOfService": "https://yourapp.com/terms",
+    "sourceCode": "https://github.com/yourname/yourapp"
+  }
+}
