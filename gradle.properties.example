@@ -1,0 +1,30 @@
+# Gradle Properties Example
+# Copy this file to gradle.properties and fill in your values
+# DO NOT commit gradle.properties to version control!
+
+# Gradle Settings
+org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=512m -XX:+HeapDumpOnOutOfMemoryError
+org.gradle.daemon=true
+org.gradle.parallel=true
+org.gradle.caching=true
+org.gradle.configuration-cache=true
+
+# AndroidX
+android.useAndroidX=true
+android.enableJetifier=true
+
+# R8
+android.enableR8.fullMode=true
+
+# Telegram API Credentials
+# Get these from https://my.telegram.org
+TG_API_ID=12345678
+TG_API_HASH=0123456789abcdef0123456789abcdef
+
+# App Configuration
+APP_VERSION_CODE=10000
+APP_VERSION_NAME=1.0.0
+
+# Build Configuration
+ENABLE_CRASHLYTICS=false
+ENABLE_ANALYTICS=false
